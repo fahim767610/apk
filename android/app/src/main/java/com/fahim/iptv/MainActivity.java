@@ -8,7 +8,7 @@ import android.webkit.*;
 
 public class MainActivity extends Activity {
     // এখানে আপনার GitHub Pages এর link বসান
-    private static final String URL = "https://YOUR-USERNAME.github.io/YOUR-REPO/";
+    private static final String URL = "https://fahim767610.github.io/apk/";
     private WebView web;
     private boolean full = false;
 
